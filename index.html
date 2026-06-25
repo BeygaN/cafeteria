@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ryvex Legion Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <span class="eyebrow">Catalogo digital</span>
+      <h1>Cyber games</h1>
+    </div>
+    <div class="cart-pill">
+      <span>Carrito</span>
+      <strong id="cartCount">0</strong>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="store">
+      <div class="section-title">
+        <h2>Juegos destacados</h2>
+        <p>Selecciona tus titulos y revisa el pedido al lado.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="producto" data-nombre="Pragmata" data-precio="100000">
+          <div class="cover cover-pragmata"><span>PG</span></div>
+          <div class="product-info">
+            <h3>Pragmata</h3>
+            <p class="category">Sci-fi aventura</p>
+            <div class="buy-row">
+              <strong>$100.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-nombre="Hollow Knight" data-precio="90000">
+          <div class="cover cover-hollow"><span>HK</span></div>
+          <div class="product-info">
+            <h3>Hollow Knight</h3>
+            <p class="category">Metroidvania</p>
+            <div class="buy-row">
+              <strong>$90.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-nombre="Forza Horizon 6" data-precio="20000">
+          <div class="cover cover-forza"><span>FH</span></div>
+          <div class="product-info">
+            <h3>Forza Horizon 6</h3>
+            <p class="category">Carreras</p>
+            <div class="buy-row">
+              <strong>$20.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-nombre="Minecraft" data-precio="5000">
+          <div class="cover cover-minecraft"><span>MC</span></div>
+          <div class="product-info">
+            <h3>Minecraft</h3>
+            <p class="category">Sandbox</p>
+            <div class="buy-row">
+              <strong>$5.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-nombre="The Last of Us" data-precio="40000">
+          <div class="cover cover-last"><span>TL</span></div>
+          <div class="product-info">
+            <h3>The Last of Us</h3>
+            <p class="category">Historia</p>
+            <div class="buy-row">
+              <strong>$40.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-nombre="Elden Ring" data-precio="35000">
+          <div class="cover cover-elden"><span>ER</span></div>
+          <div class="product-info">
+            <h3>Elden Ring</h3>
+            <p class="category">RPG fantasia</p>
+            <div class="buy-row">
+              <strong>$35.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-nombre="GTA V" data-precio="30000">
+          <div class="cover cover-gta"><span>GV</span></div>
+          <div class="product-info">
+            <h3>GTA V</h3>
+            <p class="category">Mundo abierto</p>
+            <div class="buy-row">
+              <strong>$30.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-nombre="God of War" data-precio="50000">
+          <div class="cover cover-gow"><span>GW</span></div>
+          <div class="product-info">
+            <h3>God of War</h3>
+            <p class="category">Accion</p>
+            <div class="buy-row">
+              <strong>$50.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-nombre="Resident Evil 4" data-precio="45000">
+          <div class="cover cover-re"><span>RE</span></div>
+          <div class="product-info">
+            <h3>Resident Evil 4</h3>
+            <p class="category">Survival horror</p>
+            <div class="buy-row">
+              <strong>$45.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-nombre="Cyberpunk 2077" data-precio="60000">
+          <div class="cover cover-cyber"><span>CP</span></div>
+          <div class="product-info">
+            <h3>Cyberpunk 2077</h3>
+            <p class="category">RPG futurista</p>
+            <div class="buy-row">
+              <strong>$60.000</strong>
+              <button type="button">Comprar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="carrito">
+      <div class="cart-header">
+        <div>
+          <span class="eyebrow">Pedido actual</span>
+          <h2>Carrito</h2>
+        </div>
+        <button class="clear-btn" type="button" id="clearCart">Vaciar</button>
+      </div>
+
+      <div class="cart-list" id="cartList">
+        <p class="empty">Carrito vacio - comience a comprar!</p>
+      </div>
+
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="totalGeneral">$0</strong>
+      </div>
+    </aside>
+  </main>
+
+  <script src="codigo.js"></script>
+</body>
+</html>
